@@ -42,7 +42,7 @@ export default function Footer() {
             <path d="M6.2 3.5h3l1.5 3.8-1.9 1.4a11 11 0 005.5 5.5l1.4-1.9 3.8 1.5v3a1.6 1.6 0 01-1.8 1.6A15.5 15.5 0 014.6 5.3 1.6 1.6 0 016.2 3.5z" />
           </svg>
           <div>
-            <div className="foot-phone">(803) 123-4567</div>
+            <div className="foot-phone">(803) 719-3198</div>
             <div className="foot-mail">support@simplydevineenterprises.com</div>
           </div>
         </div>

@@ -49,7 +49,7 @@ export default function LeadForm() {
           setErrors(data.errors);
         } else {
           setServerError(
-            "Something went wrong submitting your request. Please call us at (803) 123-4567 and we'll take care of it."
+            "Something went wrong submitting your request. Please call us at (803) 719-3198 and we'll take care of it."
           );
         }
         return;
@@ -58,7 +58,7 @@ export default function LeadForm() {
       setSubmitted(true);
     } catch {
       setServerError(
-        "Something went wrong submitting your request. Please call us at (803) 123-4567 and we'll take care of it."
+        "Something went wrong submitting your request. Please call us at (803) 719-3198 and we'll take care of it."
       );
     } finally {
       setSubmitting(false);

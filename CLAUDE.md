@@ -264,10 +264,10 @@ See `.env.example`.
 
 ## Contact Details
 
-- Phone: `(803) 123-4567`
+- Phone: `(803) 719-3198` — confirmed real
 - Email: `support@simplydevineenterprises.com`
 
-**Confirm these are the real values before launch** — they were placeholders in the
+**Confirm the email is the real value before launch** — it was a placeholder in the
 original mockup.
 
 ---
