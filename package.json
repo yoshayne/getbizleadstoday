@@ -1,0 +1,29 @@
+{
+  "name": "simply-devine-enterprises",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "db:setup": "node scripts/db-setup.mjs",
+    "fetch:images": "node scripts/fetch-images.mjs"
+  },
+  "dependencies": {
+    "jose": "^5.9.6",
+    "next": "16.2.10",
+    "pg": "^8.13.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/pg": "^8.11.10",
+    "@types/react": "^19.0.2",
+    "@types/react-dom": "^19.0.2",
+    "eslint": "^9.17.0",
+    "eslint-config-next": "16.2.10",
+    "typescript": "^5.7.2"
+  }
+}
