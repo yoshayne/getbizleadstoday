@@ -1,4 +1,5 @@
 import type { LeadInput } from "./types";
+import { getSiteUrl } from "./site";
 
 const BREVO_ENDPOINT = "https://api.brevo.com/v3/smtp/email";
 
@@ -38,7 +39,7 @@ export async function sendOwnerAlert(lead: LeadInput): Promise<void> {
     console.error("NOTIFY_EMAIL is not set — skipping owner alert");
     return;
   }
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "";
+  const siteUrl = getSiteUrl();
 
   await sendEmail({
     sender: sender(),
