@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start",
+    "start": "node scripts/db-setup.mjs; next start",
     "lint": "eslint .",
     "db:setup": "node scripts/db-setup.mjs",
     "fetch:images": "node scripts/fetch-images.mjs"
